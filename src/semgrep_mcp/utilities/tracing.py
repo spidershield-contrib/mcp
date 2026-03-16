@@ -31,7 +31,7 @@ SEMGREP_URL = os.environ.get("SEMGREP_URL", "https://semgrep.dev")
 
 MCP_SERVICE_NAME = "mcp"
 
-yaml = YAML()
+yaml = YAML(typ="safe", pure=True)
 tracing_disabled = os.environ.get("SEMGREP_MCP_DISABLE_TRACING", "").lower() == "true"
 
 ################################################################################
